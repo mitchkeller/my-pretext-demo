@@ -1,6 +1,6 @@
-# PreTeXt Codespace
+# PreTeXt Slideshow Template
 
-Use this template repository to quickly start a new [PreTeXt](https://pretextbook.org) project entirely in the cloud, using GitHub Codespaces.  
+Use this template repository to quickly start a new [PreTeXt](https://pretextbook.org) project for a slideshow entirely in the cloud, using GitHub Codespaces.  
 
 ## Instructions
 
