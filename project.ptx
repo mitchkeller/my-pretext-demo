@@ -6,12 +6,14 @@
         name="slides"
         format="revealjs"
         output-filename="index.html"
+        deploy-dir="slides"
         />
     <target
         name="slides-annotated"
         format="revealjs"
         output-filename="index-annotated.html"
         publication="publication_annotated.ptx"
+        deploy-dir="slides-annotated"
         />
   </targets>
 </project>
