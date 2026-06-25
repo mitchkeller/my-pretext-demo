@@ -2,28 +2,24 @@
 
 Use this template repository to quickly start a new [PreTeXt](https://pretextbook.org) project for a slideshow entirely in the cloud, using GitHub Codespaces.  
 
-## Instructions
+## Structure
 
-Look for the green button at the very top right of this page.  The button should say `Use this template` (if not make sure you are logged in to GitHub). 
-  
-Click on the button and select "Create a new repository".  On the next page, give your project a name, select public or private (this can be changed later), and click the "Create repository from template" button.
+If you are building a slideshow for an entire course, you may find it useful to use a `section` for each day of class to make it easy to navigate. 
 
-You now have a GitHub repository saved in your account.  You can come back to that page any time you want to work on your project (note the URL or else find it in the list of your repositories when you log in to GitHub).
+## Annotated vs blank
 
-To start work on your project, go to the green button at the top of *your* repository's page, which will say `<> Code`.  
+Use `component="a"` as an attribute on anything that you want in the instructor version of the slides but do not want to appear in the "blank" slides you will write on during class. Sometimes, it is cleanest to have two versions of something (or you need a placeholder in the blank slides), so you can put `component="b"` on whatever should appear in the blank slides.
 
-1. Click on this button.
-2. Click on the tab that says "Codespaces."
-3. Click "Create codespace on main."
+## Building
 
-This will open a new tab with a browser version of VS Code including everything set up to start working.  (When you first create a codespace for a project, it may take 5-10 minutes; when you restart a codespace it will be much faster).  The first thing you should do is create a new PreTeXT project.
+There are two build targets: `slides` and `slides-annotated`. 
 
-### Creating a New Project
+## Viewing
 
-1. Open the command palette by hitting `Ctrl+Shift+P` (or `F1`) and start typing "pretext new".  You will see a command titled "PreTeXt: New Project".
-2. Hit `Enter` and select what sort of project you would like to create.  
-3. Select the current suggested folder for the location of your project.
+View whichever target you have built using the usual view process. Note that because this is HTML output, what you see may suggest that information is visible that gets cut off once you are connected to a projector or if you export to PDF to annotated on a tablet.
 
-The window should reload and you will have your project there.  This readme will be gone, but you will get a new one with some new hints.
+Press the ESC key on your keyboard when viewing the slideshow as HTML to see a zoomed out view that makes it easy to advance to another section.
 
-Next time you want to work on your book, return to your newly created repository, go to the green `<> Code` button, and select the codespace you previously created.  If you don't see that codespace (perhaps you deleted it to save space), you can always create a new codespace.
+## Converting to PDF
+
+Instructions yet to come. PreTeXt is using an old version of Reveal.js, and its print to PDF feature is not great. We're going to try upgrading to a newer version of Reveal.js, which hopefully will make that better. If not, there's a utility called `decktape` that we are trying to get set up to work in a PreTeXt Codespace or Docker container.
