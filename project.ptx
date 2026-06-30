@@ -4,12 +4,14 @@
   <targets>
     <target
         name="slides"
+        source="main.ptx"
         format="revealjs"
         output-filename="index.html"
         deploy-dir="slides"
         />
     <target
         name="slides-annotated"
+        source="main.ptx"
         format="revealjs"
         output-filename="index-annotated.html"
         publication="publication_annotated.ptx"
